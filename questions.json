@@ -1,0 +1,402 @@
+{
+  "heading": "Assessment",
+  "topics": [
+    {
+      "heading": "Preposition and Prepositional Phrases",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Choose the correct preposition:<br> The picture is hanging ___ the wall.",
+    "options": [
+      { "text": "at" },
+      { "text": "in" },
+      { "text": "on" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "Complete the sentence with the right prepositional phrase:<br> The children played ___.",
+    "options": [
+      { "text": "in the garden" },
+      { "text": "at the garden" },
+      { "text": "on the garden" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Complete the sentence with the right prepositional phrase:<br> The fish swam ___.",
+    "options": [
+      { "text": "under the water" },
+      { "text": "above the water" },
+      { "text": "inside the water" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Fill in the blank with the correct preposition:<br> He was sitting ___ his best friend during the concert.",
+    "options": [
+      { "text": "on" },
+      { "text": "beside" },
+      { "text": "under" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Which of the following is not a preposition?",
+    "options": [
+      { "text": "Behind" },
+      { "text": "Beside" },
+      { "text": "Beloved" }
+    ],
+    "answer": 2
+  }
+]
+
+    },
+    {
+      "heading": "Conjunctions",
+      "questions": [
+  {
+    "questionNo": 6,
+    "question": "Complete the sentence:<br> \"___ you finish your homework, you can play outside.\"",
+    "options": [
+      { "text": "Although" },
+      { "text": "After" },
+      { "text": "Unless" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Identify the subordinating conjunction:<br> \"Because it was cold, we wore jackets.\"",
+    "options": [
+      { "text": "Because" },
+      { "text": "was" },
+      { "text": "wore" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Which pair is correlative?",
+    "options": [
+      { "text": "when / if" },
+      { "text": "and / but" },
+      { "text": "either / or" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "What type of conjunction is \"although\"?",
+    "options": [
+      { "text": "coordinating" },
+      { "text": "correlative" },
+      { "text": "subordinating" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "Identify the conjunction:<br> \"We stayed inside since it was storming.\"",
+    "options": [
+      { "text": "since" },
+      { "text": "We" },
+      { "text": "was" }
+    ],
+    "answer": 0
+  }
+]
+
+
+    },
+    {
+      "heading": "Interjections",
+      "questions": [
+  {
+    "questionNo": 11,
+    "question": "\"________! Look at that beautiful rainbow,\" gasped Emma.",
+    "options": [
+      { "text": "Ouch" },
+      { "text": "Wow" },
+      { "text": "Oh" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "What emotion does \"Hurray\" express?",
+    "options": [
+      { "text": "Anger" },
+      { "text": "Happiness" },
+      { "text": "Confusion" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "What emotion does \"Ouch\" express?",
+    "options": [
+      { "text": "Pain" },
+      { "text": "Surprise" },
+      { "text": "Boredom" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "What does the interjection \"Bravo!\" express?",
+    "options": [
+      { "text": "Anger" },
+      { "text": "Approval or praise" },
+      { "text": "Confusion" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "\"________, what do you think you're doing?\" asked the teacher.",
+    "options": [
+      { "text": "Oh" },
+      { "text": "Wow" },
+      { "text": "Hey" }
+    ],
+    "answer": 2
+  }
+]
+
+
+    },
+    {
+      "heading": "Capitalisation",
+      "questions": [
+  {
+    "questionNo": 16,
+    "question": "Which sentence has a capitalisation error?",
+    "options": [
+      { "text": "The Declaration of Independence was signed in 1776." },
+      { "text": "The constitution is an important document." },
+      { "text": "The Bill of Rights protects freedoms." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Which word is correctly capitalised?",
+    "options": [
+      { "text": "microsoft" },
+      { "text": "starbucks" },
+      { "text": "McDonald's" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "Which sentence is correctly capitalised?",
+    "options": [
+      { "text": "The train to Manchester leaves at 9 am." },
+      { "text": "the train to manchester leaves at 9 am." },
+      { "text": "The Train to manchester leaves at 9 AM." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Which sentence capitalises a language correctly?",
+    "options": [
+      { "text": "She studies French and german." },
+      { "text": "He speaks Mandarin and Arabic." },
+      { "text": "They learned spanish in school." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "Which historical term is correct?",
+    "options": [
+      { "text": "The Industrial Revolution" },
+      { "text": "The victorian era" },
+      { "text": "The Stone age" }
+    ],
+    "answer": 0
+  }
+]
+   
+    },
+    {
+      "heading": "Articles",
+      "questions": [
+  {
+    "questionNo": 21,
+    "question": "Which sentence is correct?",
+    "options": [
+      { "text": "She ate a apple for breakfast." },
+      { "text": "She ate an apple for breakfast." },
+      { "text": "She ate the apple for breakfast." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "Which sentence is correct?",
+    "options": [
+      { "text": "He is an heir to the throne." },
+      { "text": "He is a heir to the throne." },
+      { "text": "He is the heir to the throne." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 23,
+    "question": "Which sentence is correct?",
+    "options": [
+      { "text": "She is a MBA graduate." },
+      { "text": "She is an MBA graduate." },
+      { "text": "She is the MBA graduate." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 24,
+    "question": "Fill in the blank with the correct article:<br> She is ___ only child in her family.",
+    "options": [
+      { "text": "a" },
+      { "text": "an" },
+      { "text": "the" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 25,
+    "question": "Fill in the blank with the correct article:<br> He broke ___ glass by accident.",
+    "options": [
+      { "text": "a" },
+      { "text": "an" },
+      { "text": "the" }
+    ],
+    "answer": 2
+  }
+]
+
+
+    },
+    {
+      "heading": "Punctuations",
+      "questions": [
+  {
+    "questionNo": 26,
+    "question": "Which sentence uses all punctuation correctly?",
+    "options": [
+      { "text": "\"Help! I’m lost.\"" },
+      { "text": "\"Help! I’m lost?\"" },
+      { "text": "\"Help? I’m lost!\"" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 27,
+    "question": "Which sentence uses a comma correctly?",
+    "options": [
+      { "text": "\"Because it was raining, we stayed inside.\"" },
+      { "text": "\"Because it, was raining we stayed inside.\"" },
+      { "text": "\"Because it was raining we stayed, inside.\"" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 28,
+    "question": "Which sentence correctly uses the punctuation mark?",
+    "options": [
+      { "text": "\"I can’t believe it.\"" },
+      { "text": "\"I can’t believe it?\"" },
+      { "text": "\"I can’t believe it!\"" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 29,
+    "question": "Which sentence needs an exclamation mark?",
+    "options": [
+      { "text": "\"Ouch, that hurt.\"" },
+      { "text": "\"Ouch, that hurt?\"" },
+      { "text": "\"Ouch, that hurt!\"" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 30,
+    "question": "Which sentence is correctly punctuated?",
+    "options": [
+      { "text": "\"How old are you?\"" },
+      { "text": "\"How old are you!\"" },
+      { "text": "\"How old are you.\"" }
+    ],
+    "answer": 0
+  }
+]
+
+
+  
+    },
+    {
+      "heading": "Word meaning",
+      "questions": [
+  {
+    "questionNo": 31,
+    "question": "Which word best completes this sentence?<br> \"After many tries, Rahul _______ solved the difficult puzzle.\"",
+    "options": [
+      { "text": "Eventually" },
+      { "text": "admirably" },
+      { "text": "Never" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 32,
+    "question": "What does the word \"graphic\" mean?",
+    "options": [
+      { "text": "A picture or image used to show something" },
+      { "text": "A long story with many characters" },
+      { "text": "A sale at the shopping mall" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 33,
+    "question": "Which is the best example of \"plentiful\"?",
+    "options": [
+      { "text": "A desert with no water" },
+      { "text": "A basket full of ripe mangoes" },
+      { "text": "A single book on a shelf" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 34,
+    "question": "Which sentence correctly uses the word \"muttered\"?",
+    "options": [
+      { "text": "She muttered her secrets loudly in class." },
+      { "text": "He muttered a soft reply that was hard to hear." },
+      { "text": "They muttered while dancing on stage." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 35,
+    "question": "What does the word \"announce\" mean?",
+    "options": [
+      { "text": "To keep a secret" },
+      { "text": "To ask a question" },
+      { "text": "To share news or information" }
+    ],
+    "answer": 2
+  }
+]
+  
+    }
+  ]
+}
